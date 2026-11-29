@@ -236,3 +236,21 @@ h1,h2,h3,p,a{overflow-wrap:anywhere}
 .thanks-box p{margin:0;font-size:15px;line-height:1.65}
 .thanks-box a{color:var(--green);font-weight:750;text-decoration:none;border-bottom:2px solid var(--yellow)}
 .thanks-box a:hover{color:var(--deep)}
+
+.ulysses-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 195px);
+    align-items: center;
+    gap: clamp(16px, 4vw, 36px);
+}
+.ulysses-photo {
+    display: block;
+    width: 100%;
+    max-width: 195px;
+    height: auto;
+    justify-self: center;
+    border-radius: 8px;
+}
+@media (max-width: 600px) {
+    .ulysses-intro { grid-template-columns: minmax(0, 1fr); }
+}
