@@ -511,9 +511,8 @@ if (historyNews) {
     const slides = Array.from(historyNews.querySelectorAll('.history-news-slide'));
     const controls = historyNews.querySelector('.history-news-controls');
     const count = historyNews.querySelector('[data-news-count]');
-    const toggle = historyNews.querySelector('[data-news-toggle]');
     let active = 0;
-    let playing = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const playing = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     function showNews(index) {
         active = (index + slides.length) % slides.length;
@@ -521,20 +520,11 @@ if (historyNews) {
         count.textContent = `${active + 1} de ${slides.length}`;
     }
 
-    function labelNewsToggle() {
-        toggle.textContent = playing ? 'Pausar' : 'Reproduzir';
-    }
-
     historyNews.querySelector('[data-news-previous]').addEventListener('click', () => showNews(active - 1));
     historyNews.querySelector('[data-news-next]').addEventListener('click', () => showNews(active + 1));
-    toggle.addEventListener('click', () => {
-        playing = !playing;
-        labelNewsToggle();
-    });
     window.setInterval(() => {
         if (playing && !document.hidden && !historyNews.matches(':hover, :focus-within')) showNews(active + 1);
     }, 6500);
     showNews(0);
-    labelNewsToggle();
     controls.hidden = false;
 }
