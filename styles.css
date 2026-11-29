@@ -306,7 +306,7 @@ h1,h2,h3,p,a{overflow-wrap:anywhere}
 #historia .history-image { display: block; width: 100%; height: auto; border-radius: 12px; }
 
 
-#tentativas .attempts-image {
+.attempts-image, .story-portrait {
     display: block;
     width: min(100%, 420px);
     height: auto;
@@ -314,5 +314,5 @@ h1,h2,h3,p,a{overflow-wrap:anywhere}
     border-radius: 12px;
 }
 @media (max-width: 640px) {
-    #tentativas .attempts-image { width: min(100%, 250px); }
+    .attempts-image, .story-portrait { width: min(100%, 250px); }
 }
