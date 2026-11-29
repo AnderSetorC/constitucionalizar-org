@@ -303,4 +303,4 @@ h1,h2,h3,p,a{overflow-wrap:anywhere}
 .history-news-slide a > span { display: block; padding: 12px; }
 
 #historia .history-layout { row-gap: 28px; }
-#historia .history-image-slot { min-height: 220px; aspect-ratio: auto; }
+#historia .history-image { display: block; width: 100%; height: auto; border-radius: 12px; }
