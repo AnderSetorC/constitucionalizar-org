@@ -119,6 +119,28 @@
         }
         .video-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 
+        .resource-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .resource-list .resource-link {
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            gap: 6px;
+            padding: 16px 20px;
+            color: var(--ink);
+            text-decoration: none;
+        }
+        .resource-link:focus-visible {
+            outline: 2px solid var(--green);
+            outline-offset: -4px;
+        }
+        .resource-link:hover .video-link { text-decoration: underline; }
+        .resource-source { margin: 24px 0 12px; }
+        #sede-de-justica { scroll-margin-top: 100px; }
+
         /* Canal CTA */
         .channel-box {
             display: flex;
@@ -324,7 +346,7 @@
                     </div>
                     <div class="video-body">
                         <span class="video-tag">Entrevista</span>
-                        <h3>Entrevista 6</h3>
+                        <h3 id="sede-de-justica">Entrevista 6 — Sede de Justiça</h3>
                         <p>Depoimento sobre a luta pelo direito de ir e vir.</p>
                         <a class="video-link" href="https://www.youtube.com/watch?v=3JInK41U6Dw&t=2s" target="_blank" rel="noopener noreferrer">Assistir no YouTube ↗</a>
                     </div>
@@ -353,6 +375,121 @@
     </section>
 
     <!-- ══ CTA BAND ═══════════════════════════════════════════════════ -->
+    <section class="story-section" id="sites-privados">
+        <div class="container">
+            <h2>Sites privados</h2>
+            <ul class="video-grid resource-list">
+                <li class="video-card">
+                    <a class="resource-link" href="#sede-de-justica">
+                        <strong>Sede de Justiça</strong>
+                        <span class="video-link">Ver na Videoteca</span>
+                    </a>
+                </li>
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/@spotniks/videos" target="_blank" rel="noopener noreferrer">
+                        <strong>Spotniks</strong>
+                        <span class="video-link">Ver vídeos no YouTube <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="story-section" id="sites-publicos" style="background:#fbfcfa">
+        <div class="container">
+            <h2>Sites públicos</h2>
+            <h3 class="resource-source">TV Justiça</h3>
+            <ul class="video-grid resource-list">
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/playlist?list=PLVwNANcUXyA_McADqvvFJdasxVNM4_skr" target="_blank" rel="noopener noreferrer">
+                        <strong>Artigo 5º</strong>
+                        <span class="video-link">Abrir playlist <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/playlist?list=PLVwNANcUXyA8WtGmVJsgO7AaqRsm1ahKo" target="_blank" rel="noopener noreferrer">
+                        <strong>Descomplicando</strong>
+                        <span class="video-link">Abrir playlist <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/playlist?list=PLVwNANcUXyA85gy5r6gM30xin8bz23tbM" target="_blank" rel="noopener noreferrer">
+                        <strong>Direito em 1 minuto</strong>
+                        <span class="video-link">Abrir playlist <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/playlist?list=PLVwNANcUXyA9yYCexA4C_ymtdCrNX8B3R" target="_blank" rel="noopener noreferrer">
+                        <strong>E você com isso?</strong>
+                        <span class="video-link">Abrir playlist <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/playlist?list=PLVwNANcUXyA99W0m6cs0X4Ul3m6Wrwf8f" target="_blank" rel="noopener noreferrer">
+                        <strong>Repórter Justiça</strong>
+                        <span class="video-link">Abrir playlist <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/playlist?list=PLVwNANcUXyA81WvgoovrQUSgSKHtM5kUm" target="_blank" rel="noopener noreferrer">
+                        <strong>Justiça na Tarde</strong>
+                        <span class="video-link">Abrir playlist <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/playlist?list=PLVwNANcUXyA-uWayWJ5sTka0FgB-4LPqd" target="_blank" rel="noopener noreferrer">
+                        <strong>Plenárias</strong>
+                        <span class="video-link">Abrir playlist <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/playlist?list=PLVwNANcUXyA9qHpaNlJS937jDuq8ZZe7W" target="_blank" rel="noopener noreferrer">
+                        <strong>Saber Direito</strong>
+                        <span class="video-link">Abrir playlist <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/@RadioeTVJustica" target="_blank" rel="noopener noreferrer">
+                        <strong>Revista Justiça</strong>
+                        <span class="video-link">Ver no canal oficial <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/playlist?list=PLVwNANcUXyA9C6o_q51j4Cz1-2LGgE6C" target="_blank" rel="noopener noreferrer">
+                        <strong>A Voz do Brasil (Judiciário)</strong>
+                        <span class="video-link">Abrir playlist <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+            </ul>
+
+            <h3 class="resource-source">Rádio Gov</h3>
+            <ul class="video-grid resource-list">
+                <li class="video-card">
+                    <a class="resource-link" href="https://radiogov.ebc.com.br/programas/a-voz-do-brasil-download" target="_blank" rel="noopener noreferrer">
+                        <strong>A Voz do Brasil (Geral)</strong>
+                        <span class="video-link">Ouvir na Rádio Gov <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+            </ul>
+
+            <h3 class="resource-source">TV Cultura</h3>
+            <ul class="video-grid resource-list">
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/playlist?list=PL0Qz-covvhxTjSO8u2NwrUI98fjrt0yI-" target="_blank" rel="noopener noreferrer">
+                        <strong>Negros em Foco</strong>
+                        <span class="video-link">Abrir playlist <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+                <li class="video-card">
+                    <a class="resource-link" href="https://www.youtube.com/rodaviva" target="_blank" rel="noopener noreferrer">
+                        <strong>Roda Viva</strong>
+                        <span class="video-link">Ver canal no YouTube <span aria-hidden="true">↗</span></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
     <section class="cta-band">
         <div class="container">
             <div>
