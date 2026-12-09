@@ -39,8 +39,6 @@ p:last-child{margin-bottom:0}
 .menu nav a:last-child{border:0}
 .menu nav a:hover{color:#997200}
 .hero{background:var(--green);color:#fff;text-align:center;padding:0 0 58px}
-.hero-logo-band{background:#fff;width:100%;padding:22px 0;display:flex;justify-content:center;align-items:center;gap:clamp(12px,4vw,40px);margin-bottom:48px}
-.hero-logo-band img{width:min(42%,280px);height:auto}
 .hero-inner{max-width:850px}
 .hero-kicker{font-weight:650;font-size:clamp(19px,2.2vw,25px);line-height:1.4;margin-bottom:22px}
 .hero h1{color:var(--yellow);font-size:clamp(34px,5.1vw,62px);line-height:1.06;letter-spacing:-1.5px;margin:0 0 24px;font-weight:900}
@@ -162,8 +160,6 @@ body{font-size:16px}
 .menu summary span{font-size:17px;padding-left:3px}
 .menu nav{right:-180px;top:48px;width:min(280px,calc(100vw - 36px))}
 .hero{padding:0 0 40px}
-.hero-logo-band{padding:16px 0;margin-bottom:32px}
-.hero-logo-band img{width:min(42%,180px)}
 .hero h1{letter-spacing:-1px;font-size:36px}
 .hero h1 span{font-size:20px;line-height:1.3}
 .hero .cta-button{width:100%;font-size:13px}
@@ -337,3 +333,35 @@ h1,h2,h3,p,a{overflow-wrap:anywhere}
 .moves-objectives li{padding-left:5px;margin-bottom:8px;font-size:16px;line-height:1.6}
 .moves-objectives li::marker{color:var(--green);font-weight:800}
 @media(max-width:640px){.moves-card{grid-template-columns:minmax(0,1fr);gap:18px;padding:22px 20px;border-radius:12px}.moves-icon{width:58px;height:58px;border-radius:14px}.moves-icon svg{width:34px;height:34px}.moves-copy{padding-left:0;border-left:0}.moves-copy h3{font-size:23px}.moves-copy p{font-size:16px}.moves-values{display:grid;grid-template-columns:1fr;gap:12px}.moves-section #moves-title{gap:12px;font-size:32px}}
+
+/* Duas marcas no cabeçalho, com espaço para leitura. */
+.header-inner{min-height:144px;padding-block:14px}
+.header-brand{display:flex;align-items:center;gap:20px;flex-shrink:0;text-decoration:none}
+.header-brand .logo,.header-partner-logo{width:112px;height:112px;object-fit:contain}
+.hero{padding-top:48px}
+html{scroll-padding-top:160px}
+@media(max-width:900px){.header-brand{gap:14px}.header-brand .logo,.header-partner-logo{width:92px;height:92px}.header-inner{min-height:120px}html{scroll-padding-top:136px}}
+@media(max-width:640px){.header-inner{flex-direction:column;justify-content:center;gap:12px;min-height:0;padding-block:14px}.header-brand{gap:24px}.header-brand .logo,.header-partner-logo{width:90px;height:90px}.header-actions{width:100%;justify-content:center;gap:10px;flex-wrap:nowrap}.header-actions .cta-button{font-size:11px;padding:11px 12px}.menu summary{font-size:12px}.menu nav{top:166px}.hero{padding-top:34px}html{scroll-padding-top:186px}}
+/* Frase principal em uma linha no celular. */
+@media(max-width:640px){.hero h1{font-size:clamp(15px,4.45vw,28px);letter-spacing:-.45px;white-space:nowrap}.hero h1 span{font-size:clamp(16px,4.5vw,24px);white-space:normal;letter-spacing:0;margin-bottom:14px}}
+/* Uma boa coincidência */
+.coincidence-image{display:block;width:100%;height:auto;border-radius:12px;align-self:start}
+.coincidence-documents{margin-top:32px}
+.coincidence-documents h3{font-size:19px;margin-bottom:18px}
+.coincidence-documents a{display:grid;grid-template-columns:40px minmax(0,1fr) 18px;gap:14px;align-items:center;padding:20px 16px;margin-bottom:12px;text-decoration:none;border:1px solid var(--line);border-radius:9px;background:var(--pale);font-size:15px;font-weight:650;line-height:1.5}
+.coincidence-documents a:hover{border-color:var(--green);background:#eaf2e8}
+.document-type{display:grid;place-items:center;min-height:36px;border-radius:5px;background:var(--green);color:var(--yellow);font-size:11px;letter-spacing:.5px}
+@media(max-width:640px){.coincidence-documents{margin-top:24px}.coincidence-documents a{padding:16px 12px;gap:10px;font-size:14px}.coincidence-image{max-width:100%;height:auto}}
+/* Relato e documentos sobre o acesso ao SUS. */
+.coincidence-subtitle{display:block;font-size:.55em;line-height:1.3;letter-spacing:0;margin-top:14px;color:var(--green)}
+.coincidence-narrative p{margin-bottom:22px}
+.coincidence-callout{padding:22px 24px;border-radius:12px;margin:24px 0;border-left:4px solid var(--yellow);background:#fff8db}
+.coincidence-callout p:last-child{margin-bottom:0}
+.coincidence-outcome{background:#edf6e8;border-color:#70a956}
+.coincidence-outcome>p>strong:first-child{color:var(--green)}
+.coincidence-attention{background:#fff8db;border:1px solid #efda8d;border-radius:12px;padding:26px;margin-bottom:24px}
+.coincidence-attention h3{display:flex;align-items:center;gap:10px;color:var(--green)}
+.coincidence-attention h3 span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--yellow);font-weight:900}
+.coincidence-attention p{margin:0;font-size:16px}
+.coincidence-section>.container>.coincidence-documents{margin-top:40px}
+@media(max-width:640px){.coincidence-callout{padding:20px}.coincidence-attention{padding:22px 18px}.coincidence-subtitle{font-size:20px}.coincidence-section>.container>.coincidence-documents{margin-top:28px}}
