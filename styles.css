@@ -316,3 +316,24 @@ h1,h2,h3,p,a{overflow-wrap:anywhere}
 @media (max-width: 640px) {
     .attempts-image, .story-portrait { width: min(100%, 250px); }
 }
+/* O que nos move — identidade institucional */
+.moves-section{background:linear-gradient(180deg,#fff 0%,#f7faf6 100%)}
+.moves-section #moves-title{display:flex;align-items:center;gap:18px;margin-bottom:32px}
+.moves-section #moves-title::before{content:"";width:7px;height:1.05em;flex-shrink:0;background:var(--yellow);border-radius:6px}
+.moves-legacy-anchor{display:block;scroll-margin-top:120px}
+.moves-cards{display:grid;gap:18px}
+.moves-card{display:grid;grid-template-columns:88px minmax(0,1fr);gap:26px;align-items:start;padding:28px;border:1px solid #bed1c3;border-radius:16px;background:#fff;box-shadow:0 3px 14px #003d2b04}
+.moves-icon{width:80px;height:80px;display:grid;place-items:center;background:var(--green);color:var(--yellow);border-radius:19px}
+.moves-icon svg{width:46px;height:46px}
+.moves-copy{border-left:3px solid #dce8d9;padding-left:25px;min-width:0}
+.moves-copy h3{text-transform:uppercase;font-size:clamp(21px,2.4vw,30px);line-height:1.15;letter-spacing:-.5px;color:var(--green);margin-bottom:12px}
+.moves-copy p{font-size:17px;line-height:1.7;margin-bottom:14px}
+.moves-copy p:last-child{margin-bottom:0}
+.moves-copy mark{background:#fff0a6;color:var(--ink);padding:1px 3px;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:3px}
+.moves-values{list-style:none;display:flex;flex-wrap:wrap;gap:12px 24px;padding:0;margin:18px 0 3px}
+.moves-values li{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:800;text-transform:uppercase}
+.moves-values li::before{content:"";width:8px;height:8px;background:var(--green);border-radius:2px;flex-shrink:0}
+.moves-objectives{border-left:3px solid #dce8d9;padding-left:28px;margin:20px 0 0}
+.moves-objectives li{padding-left:5px;margin-bottom:8px;font-size:16px;line-height:1.6}
+.moves-objectives li::marker{color:var(--green);font-weight:800}
+@media(max-width:640px){.moves-card{grid-template-columns:minmax(0,1fr);gap:18px;padding:22px 20px;border-radius:12px}.moves-icon{width:58px;height:58px;border-radius:14px}.moves-icon svg{width:34px;height:34px}.moves-copy{padding-left:0;border-left:0}.moves-copy h3{font-size:23px}.moves-copy p{font-size:16px}.moves-values{display:grid;grid-template-columns:1fr;gap:12px}.moves-section #moves-title{gap:12px;font-size:32px}}
