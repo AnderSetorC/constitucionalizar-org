@@ -20,7 +20,7 @@ p:last-child{margin-bottom:0}
 .eyebrow span{height:3px;width:48px;background:var(--yellow);display:inline-block}
 .skip-link{position:absolute;top:-100px;left:10px;background:#fff;padding:12px;z-index:100}
 .skip-link:focus{top:10px}
-.site-header{position:sticky;top:0;background:#fffffff5;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:20}
+.site-header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:20}
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:108px}
 .logo{width:80px}
 .header-actions{display:flex;align-items:center;gap:14px}
@@ -365,3 +365,8 @@ html{scroll-padding-top:160px}
 .coincidence-attention p{margin:0;font-size:16px}
 .coincidence-section>.container>.coincidence-documents{margin-top:40px}
 @media(max-width:640px){.coincidence-callout{padding:20px}.coincidence-attention{padding:22px 18px}.coincidence-subtitle{font-size:20px}.coincidence-section>.container>.coincidence-documents{margin-top:28px}}
+/* Marcas lado a lado no rodapé. */
+.footer-logos{display:flex;align-items:center;justify-content:flex-end;gap:14px}
+.footer-logos img{width:88px;height:88px;object-fit:contain;flex-shrink:0}
+@media(max-width:1000px){.footer-logos{justify-self:end}}
+@media(max-width:640px){.footer-logos{justify-content:center;gap:20px}}
