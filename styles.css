@@ -409,3 +409,6 @@ html{scroll-padding-top:160px}
 .constituzil-section{background:var(--pale)}
 #desafio-ulysses{background:#fff}
 #desafio-ulysses + .related-section{background:var(--pale)}
+
+/* Equilibra o relato do Guarujá com o carrossel ao lado. */
+.history-guaruja-copy{align-self:center}
