@@ -377,3 +377,35 @@ html{scroll-padding-top:160px}
 .coincidence-attention--red p{font-size:16px;line-height:1.65;color:var(--ink)}
 .coincidence-attention--red p strong{color:#a61e25}
 @media(max-width:640px){.coincidence-attention--red{padding:20px 18px}.coincidence-attention--red p{font-size:15px}}
+.pledge .highlight{color:#000;font-weight:850}
+/* Foto das fundadoras sem recorte. */
+.team-photo{display:block;width:100%;height:auto;align-self:center;border-radius:12px}
+
+/* Marca Cidadania oculta: centraliza o logo restante no card. */
+.project-card-media--logos{grid-template-columns:minmax(0,1fr)}
+/* Mantém o logo da Mesa de Trabalho dentro da área de imagem. */
+.project-card-media--logos{display:flex;align-items:center;justify-content:center;overflow:hidden;padding:12px 18px 20px}
+.project-card-media--logos img{width:100%;height:100%;max-height:100%;min-height:0;object-fit:contain}
+/* Desafio Constituzil: texto editável e arte lado a lado. */
+.constituzil-section{padding:60px 0;background:#fff}
+.constituzil-panel{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:36px;padding:40px;border:1px solid #d7e5d7;border-top:5px solid var(--yellow);border-radius:16px;background:linear-gradient(120deg,#f2f7ef 0%,#fff 75%)}
+.constituzil-badge{display:inline-flex;gap:10px;align-items:center;background:var(--green);color:#fff;padding:10px 16px;border-radius:6px;font-size:13px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;margin-bottom:24px}
+.constituzil-badge svg{width:25px;height:25px;flex-shrink:0;color:var(--yellow)}
+.constituzil-copy #constituzil-title{font-size:clamp(34px,3.8vw,52px);line-height:1.08;margin-bottom:24px;letter-spacing:-1.5px;color:var(--deep)}
+.constituzil-copy #constituzil-title>span{display:block;font-size:.47em;line-height:1.35;letter-spacing:0;text-transform:none;margin-bottom:8px}
+.constituzil-copy #constituzil-title em{color:#a97700;font-style:italic;text-decoration:underline;text-decoration-color:var(--yellow);text-underline-offset:6px}
+.constituzil-copy p:not(.constituzil-badge){font-size:17px;line-height:1.65}
+.constituzil-emphasis{color:#b72323}
+.constituzil-copy .cta-button{padding:19px 24px;margin-top:6px;font-size:15px}
+.constituzil-visual{min-width:0;background:#fff;border-radius:12px;overflow:hidden}
+.constituzil-visual img{width:100%;height:auto;display:block}
+@media(max-width:900px){.constituzil-panel{padding:28px;gap:24px}.constituzil-copy #constituzil-title{font-size:36px}.constituzil-copy p:not(.constituzil-badge){font-size:16px}}
+@media(max-width:640px){.constituzil-section{padding:40px 0}.constituzil-panel{grid-template-columns:minmax(0,1fr);padding:24px 18px;gap:28px}.constituzil-badge{font-size:10px;letter-spacing:.3px;padding:9px 11px;gap:8px}.constituzil-copy #constituzil-title{font-size:clamp(29px,8vw,42px);letter-spacing:-1px}.constituzil-copy #constituzil-title>span{font-size:19px}.constituzil-copy .cta-button{width:100%;font-size:13px;padding:17px 12px}.constituzil-visual{max-width:420px;justify-self:center}}
+.ebook-bottle{display:flex;justify-content:center;margin:28px 0 36px}
+.ebook-bottle img{display:block;width:min(100%,240px);height:auto;object-fit:contain}
+@media(max-width:640px){.ebook-bottle img{width:min(100%,200px)}}
+.ebook-section .ebook-title{text-align:center}
+/* Alternância de fundos entre formulário, Constituzil e links. */
+.constituzil-section{background:var(--pale)}
+#desafio-ulysses{background:#fff}
+#desafio-ulysses + .related-section{background:var(--pale)}
