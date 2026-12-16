@@ -370,3 +370,10 @@ html{scroll-padding-top:160px}
 .footer-logos img{width:88px;height:88px;object-fit:contain;flex-shrink:0}
 @media(max-width:1000px){.footer-logos{justify-self:end}}
 @media(max-width:640px){.footer-logos{justify-content:center;gap:20px}}
+/* Aviso compacto com destaque em vermelho. */
+.coincidence-attention--red{background:#fff1f0;border:1px solid #efb4b0;border-left:5px solid #c62828;padding:24px;border-radius:12px}
+.coincidence-attention--red h3{color:#a61e25;font-size:19px;gap:12px;margin-bottom:14px}
+.coincidence-attention--red h3 .sus-siren{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;background:none;border-radius:0;font-size:27px;font-weight:normal;flex-shrink:0}
+.coincidence-attention--red p{font-size:16px;line-height:1.65;color:var(--ink)}
+.coincidence-attention--red p strong{color:#a61e25}
+@media(max-width:640px){.coincidence-attention--red{padding:20px 18px}.coincidence-attention--red p{font-size:15px}}
