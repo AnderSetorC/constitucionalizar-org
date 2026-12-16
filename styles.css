@@ -412,3 +412,9 @@ html{scroll-padding-top:160px}
 
 /* Equilibra o relato do Guarujá com o carrossel ao lado. */
 .history-guaruja-copy{align-self:center}
+
+/* Resumo e aviso do SUS lado a lado. */
+.coincidence-summary{margin-top:28px;align-items:stretch}
+.coincidence-summary .coincidence-outcome,.coincidence-summary .coincidence-attention{margin:0}
+.coincidence-summary .coincidence-outcome{display:flex;align-items:center}
+@media(max-width:640px){.coincidence-summary{gap:18px}}
