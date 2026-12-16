@@ -428,3 +428,8 @@ html{scroll-padding-top:160px}
 .thanks-box a{font-weight:850;border-bottom:2px solid var(--green)}
 .thanks-box strong{font-weight:900}
 @media(max-width:640px){.thanks-box h3{font-size:21px}}
+
+/* Mesma altura de imagem e início de texto em todos os cards. */
+.projects-grid .project-card-media{flex-shrink:0;overflow:hidden}
+.project-card-media--stickers{display:flex;align-items:center;justify-content:center}
+.project-card-media--stickers img{max-width:100%;max-height:100%;object-fit:contain}
