@@ -433,3 +433,10 @@ html{scroll-padding-top:160px}
 .projects-grid .project-card-media{flex-shrink:0;overflow:hidden}
 .project-card-media--stickers{display:flex;align-items:center;justify-content:center}
 .project-card-media--stickers img{max-width:100%;max-height:100%;object-fit:contain}
+/* Moldura do convite à dose mensal de cidadania. */
+.ebook-section>.container>.ebook-content{max-width:960px;padding:40px;border:1px solid #d7e5d7;border-top:5px solid var(--yellow);border-radius:16px;background:linear-gradient(135deg,#f5f9f2 0%,#fff 60%);box-shadow:0 8px 28px #003d2b08}
+.ebook-section .ebook-title{font-size:clamp(26px,3vw,36px);line-height:1.2;margin-bottom:22px}
+.ebook-section .ebook-bottle{margin:22px 0 30px}
+.ebook-section .ebook-bottle img{filter:drop-shadow(0 10px 12px #003d2b12)}
+.ebook-section .ebook-form{background:#fff;border-color:#dce6df;margin-bottom:0}
+@media(max-width:640px){.ebook-section>.container>.ebook-content{padding:28px 18px;border-radius:12px}.ebook-section .ebook-title{font-size:26px}.ebook-section .ebook-form{padding:22px 14px}}
