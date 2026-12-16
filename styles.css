@@ -228,8 +228,8 @@ h1,h2,h3,p,a{overflow-wrap:anywhere}
 
 .related-links a.related-link-active{display:block;background:#fff;border:1px solid var(--green);border-radius:8px;padding:20px 16px;text-align:left;font-size:12px;line-height:1.5;font-weight:800;text-transform:uppercase;color:var(--green);min-height:64px;overflow-wrap:anywhere;text-decoration:none}
 .related-links a.related-link-active:hover{background:var(--green);color:#fff}
-.thanks-box{margin-top:24px;padding:22px 28px;background:#fffbe6;border-left:4px solid var(--yellow);border-radius:6px}
-.thanks-box p{margin:0;font-size:15px;line-height:1.65}
+.thanks-box{margin-top:28px;padding:34px 36px;background:#fffbe6;border-left:4px solid var(--yellow);border-radius:6px}
+.thanks-box p{margin:0;font-size:18px;line-height:1.75}
 .thanks-box a{color:var(--green);font-weight:750;text-decoration:none;border-bottom:2px solid var(--yellow)}
 .thanks-box a:hover{color:var(--deep)}
 
@@ -418,3 +418,13 @@ html{scroll-padding-top:160px}
 .coincidence-summary .coincidence-outcome,.coincidence-summary .coincidence-attention{margin:0}
 .coincidence-summary .coincidence-outcome{display:flex;align-items:center}
 @media(max-width:640px){.coincidence-summary{gap:18px}}
+
+@media(max-width:640px){.thanks-box{padding:26px 22px}.thanks-box p{font-size:17px}}
+
+/* Reconhecimento dos colaboradores. */
+.thanks-box{background:#ffed9b;border:1px solid #e4c247;border-left:6px solid var(--green);border-radius:10px}
+.thanks-box h3{color:var(--deep);font-size:24px;text-transform:uppercase;letter-spacing:-.4px;margin:0 0 14px}
+.thanks-box p{color:var(--deep);font-weight:600}
+.thanks-box a{font-weight:850;border-bottom:2px solid var(--green)}
+.thanks-box strong{font-weight:900}
+@media(max-width:640px){.thanks-box h3{font-size:21px}}
